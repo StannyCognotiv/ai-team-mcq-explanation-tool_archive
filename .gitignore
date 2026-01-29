@@ -1,0 +1,22 @@
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+
+# Generated files
+*.pdf
+
+# Storage directories
+assets/
+outputs/
+others/
+
+# OS files
+.DS_Store
+Thumbs.db
